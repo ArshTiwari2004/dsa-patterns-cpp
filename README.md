@@ -164,4 +164,3 @@ A rough guide. It will not always be right, but it is a good first guess.
 ## Found a mistake?
 
 Open an issue or a pull request. If something in a file is confusing, that counts as a mistake too, so please tell me.
-# dsa-patterns-cpp
