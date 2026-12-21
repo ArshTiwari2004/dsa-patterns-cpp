@@ -1,0 +1,7 @@
+# compiled files
+run
+a.out
+*.exe
+*.o
+*.out
+.vscode/
